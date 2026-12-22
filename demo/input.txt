@@ -1,0 +1,66 @@
+1
+1
+12P3456
+Ahmed Ali
+30112198501234
+M
+29/02/2004
+01012345678
+MCTA
+2
+
+1
+12P3457
+Mona Hassan
+30212198501234
+F
+14/08/2005
+01112345678
+CSE
+1
+
+6
+2
+1
+MCT261
+Computer Aided Drawing
+3
+
+1
+CSE121
+Intro to Logic Design
+3
+
+1
+PHM213
+Differential Equations
+4
+
+5
+3
+1
+12P3456
+MCT261
+37
+55
+
+1
+12P3456
+CSE121
+34
+50
+
+1
+12P3456
+PHM213
+30
+47
+
+1
+12P3457
+CSE121
+38
+56
+
+6
+4
