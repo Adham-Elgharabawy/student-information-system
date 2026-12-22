@@ -8,7 +8,7 @@ A C++ console app that manages students, courses and grades, calculates GPA and 
 
 | | |
 |---|---|
-| **Type** | C++ programming course project, 2026 |
+| **Type** | Team project, C++ programming course, 2026 |
 | **Language** | C++, standard library only |
 | **Size** | One source file, about 1,850 lines |
 | **Capacity** | 100 students, 50 courses, 500 grade records |
